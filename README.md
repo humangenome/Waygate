@@ -12,9 +12,11 @@
 
 # Waygate
 
-Dimraeth has no dedicated server. Its multiplayer is a Steam lobby hosted from one player's copy of the game. Waygate adds a Dimraeth dedicated server. Players join it by IP with the Waygate app.
+Waygate is a community-made Dimraeth dedicated server with a live map. Players join it by IP with the Waygate app.
 
 Every player needs the Waygate app to join.
+
+Dimraeth also has its own dedicated server, the Dimraeth Dedicated Server app in your Steam library under Tools. Players join it from the game's server browser, without Waygate.
 
 ## Features
 
