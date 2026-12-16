@@ -21,7 +21,7 @@ Dimraeth also has its own dedicated server, the Dimraeth Dedicated Server app in
 ## Features
 
 ### 🗺️ Live map
-Every Waygate server has its own web page with a live map: the world drawn from the game's own pixels, every player's position every five seconds, the Waygates and crystals they've found, and fog of war over ground nobody has explored yet. The owner unlocks the console, kick and ban, and Discord alerts with the admin password. Details in [WaygateServer](https://github.com/HumanGenome/WaygateServer#the-web-page).
+A Waygate server you host yourself has its own web page with a live map: the world drawn from the game's own pixels, every player's position every five seconds, the Waygates and crystals they've found, and fog of war over ground nobody has explored yet. The owner unlocks the console, kick and ban, and Discord alerts with the admin password. On a rented server, the map and console are in your host's control panel instead. Details in [WaygateServer](https://github.com/HumanGenome/WaygateServer#the-web-page).
 
 <p align="center">
   <img src="docs/img/web-v0.3.15.png" alt="A Waygate server's own web page: the world map from the game's own pixels with the players' live positions" width="860">
@@ -77,7 +77,7 @@ If Windows says Smart App Control blocked the installer, wait a day or two for W
 
 If the app closes to update and then won't open, download `WaygateSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Waygate/releases/latest) and run it again.
 
-The app updates itself when a new version is out.
+Have Waygate 0.3.23 or older? Download the installer again and run it once.
 
 ### Host your own
 You need a Windows PC and Dimraeth's game files from your own Steam copy. Setup, ports and settings are in [WaygateServer](https://github.com/HumanGenome/WaygateServer).
